@@ -1499,8 +1499,34 @@ const TOOLS = [
     status: "Reviewed · Not tested",
     note: "Your assistant can now test a phone app on a real phone, not just write it. Keep it on a test phone: it can press anything a person can."
   },
+  {
+    num: "60",
+    added: "2026-11-17",
+    updated: "2026-11-17",
+    name: "dream-loop",
+    category: "Design",
+    maker: "Anshu Chimala",
+    makerType: "person",
+    tagline: "Has your coding agent build to match a picture of the finished result",
+    blurb: "A skill, a saved set of instructions for a coding agent (an AI assistant that writes and runs code on your computer), that first has an image generator draw what the finished game, app or 3D scene should look like. The agent builds toward that picture while a second agent compares screenshots with it and says what is still off, round after round. Its maker has tested it only with GPT-6 Astra, an OpenAI model, in Codex.",
+    repo: "https://github.com/achimala/dream-loop",
+    repoLabel: "GITHUB REPO",
+    needs: "A coding agent that reads skills and can look at images, such as Codex (from OpenAI) or Claude Code (from Anthropic). Both need an account with their maker, and a long run like this needs a paid plan. Ideally one that can start subagents, helpers it hands work to. An image generator, either built into the agent (Codex has one) or reached through an API key, a password-like code, for a service such as Gemini. Node.js, a free program from nodejs.org that runs small tools on your computer, for the install command. Optional: Blender, a free 3D modelling app, for custom 3D shapes, and a key for Fal, a paid service that turns pictures into 3D models",
+    cost: "Free and open source under the MIT licence. Running it has no fixed price and is not cheap: it builds and checks over many rounds on your agent's plan, so the cost depends on your plan and how many rounds run, and its maker warns it can use a lot without a time limit. Setting a time limit is how you cap it. Image generation through an API key and 3D models from Fal are billed by those services, so check their prices before you add a key.",
+    why: "Ask an AI agent for a good-looking game scene and you usually get something that works but looks plain, because the agent has no clear picture of what good looks like and no way to tell how far off it is. dream-loop gives it both. First an image generator draws the target: a realistic screenshot of the finished thing, not a painting of it. The agent builds toward that picture. Then a separate subagent, a second AI helper called the critic that sees only the screenshot and the target, compares the two and lists what still differs, such as lighting, materials or layout. The agent fixes those and the loop repeats until the critic is satisfied, and it can then draw an even better target and go again. It is a way of working for visuals, mostly 3D scenes in the browser, not an app with buttons. Its maker has tested it only with GPT-6 Astra, an OpenAI model, in Codex and expects other strong models to cope, but that is untested.",
+    when: "Reach for it when the look is the point, such as a game demo, a 3D scene or a page where a plain result will not do, and you can leave the agent working for an hour or more. Put a time limit in your request, because without one it keeps going until the critic is satisfied, which can use a lot of your plan. If your agent cannot generate images, it stops and asks you to supply the target picture or connect a generator. The skill picks a lighter or a heavier way of working from your subscription: ChatGPT Plus or similar gets the lighter one, which stops after three rounds for you to review, and ChatGPT Pro gets the heavier one. It keeps its working files in a .dream-loop folder inside your project.",
+    how: [
+      "Install Node.js from nodejs.org if you do not have it. Open the Terminal app, the window where you type commands, and go to a fresh project folder for a first try (type cd, a space, drag the folder onto the window, and press Enter). Paste the command below. It uses npx, the helper that comes with Node.js, to copy the skill into the place your agent looks for skills.",
+      "Start your agent in that folder: in the Codex or Claude Code app, open the folder as your project, or in the Terminal type codex or claude and press Enter. Then describe what you want, naming the look, the technology, the controls and a time limit, for example `Use dream loop to build a Three.js scene in the browser: a lantern-lit market at night with a wet stone floor and a camera I can drag to rotate. Time limit 1 hour.` Three.js is a free toolkit for drawing 3D in web pages. If you already have a picture of the result you want, give it that instead.",
+      "When the target picture is ready, ask the agent to show it to you (it is saved as .dream-loop/target.png in your project) and check it is what you want, because everything is built toward it. When the agent stops, ask it for the link to the result and open that in your browser, compare it with the target yourself, and ask for more rounds only if the remaining gap is worth the extra usage."
+    ],
+    command: "npx skills add achimala/dream-loop",
+    commandTarget: "terminal",
+    status: "Reviewed · Not tested",
+    note: "The idea worth borrowing is the target picture: an agent that can see what good looks like and measure the gap does better than one told to make it look nice. Set a time limit, or the loop will spend as much of your plan as it can."
+  },
 ];
 
 /* Bump this when you edit the log — it feeds the colophon status line.
    og-image.png carries no tool count, so adding an entry does not stale it. */
-const LOG_UPDATED = "23.10.2026";
+const LOG_UPDATED = "17.11.2026";

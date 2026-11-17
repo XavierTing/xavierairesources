@@ -65,6 +65,7 @@ Curated by Xavier Ting, Vice President at OCBC, Singapore. Nobody paid to be on 
 - [Awesome Opus 5.5 Videos](https://xaviertingai.com/tools/awesome-opus-5-5-videos.html): Shows you short videos made with Claude Opus 5.5 and the prompts behind them
 - [Adobe Creative Suite Alternatives / ArtCraft](https://xaviertingai.com/tools/adobe-creative-suite-alternatives-artcraft.html): Gives you free, open-source stand-ins for Adobe's creative apps
 - [ARTEMIS](https://xaviertingai.com/tools/artemis.html): Lets your AI assistant use a real Android phone the way you would
+- [dream-loop](https://xaviertingai.com/tools/dream-loop.html): Has your coding agent build to match a picture of the finished result
 
 ## Course
 
