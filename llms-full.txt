@@ -12,7 +12,7 @@ AI & Design Leader at OCBC in Singapore. He builds with AI every day and writes 
 - X: https://x.com/xaviertingai (@xaviertingai)
 - Portfolio: https://www.xavierting.com/
 - Credentials: Master Certified Nielsen Norman Group UX Specialist; Certified Scrum Master and Product Owner; Certified LEGO® SERIOUS PLAY® facilitator
-- Tools listed: 60 · Categories: 7 · Last updated: 17.11.2026
+- Tools listed: 61 · Categories: 7 · Last updated: 03.12.2026
 
 Entries are independently curated and carry their own usage status. Nobody paid to be on this list.
 
@@ -1553,10 +1553,36 @@ Reach for it when the look is the point, such as a game demo, a 3D scene or a pa
 
 ---
 
+## 61. Harness2: Refines the setup around an AI agent one task at a time, without retraining the model
+
+- **Category:** Workflow
+- **Made by:** Google Research
+- **Source:** https://github.com/google-research/harness2
+- **Page:** https://xaviertingai.com/tools/harness2.html
+- **You'll need:** Linux, Python 3.12, and uv, a free helper that installs Python packages. The local demo needs nothing else and no model account. The model-backed benchmark runs also need Node.js 20 or newer, the Google Cloud CLI, a Google Cloud project with Vertex AI (Google's hosted AI service) named in the project's .env settings file, and the extra software for each benchmark: Pandoc and Poppler, two document converters, for LAB, and Docker, which runs programs in sealed boxes, for WorkBuddy-Bench
+- **Cost:** Free and open source under the Apache 2.0 licence. The local demo costs nothing. Runs on the real benchmarks call AI models and incur API costs, charges for each request, so start with a small task selection. The README says this is not an officially supported Google product.
+- **Curator's status:** Reviewed · Not tested
+- **Install / run:** `uv pip install -e '.[render]'`
+
+**Why use Harness2?**
+An AI agent is a model plus the system around it: the prompt, the tools, the memory and the rest. That system is called the harness, and it is usually tuned once by hand and then reused, even when a new task is quite different. Harness2 (written Harness² by its authors) treats the harness as something to refine while the agent works, with the model's weights, its learned settings, left fixed. It exposes eight editable parts: system prompt, guardrails, memory, tool guidance, subagents, skills, scripts and plugins. It works at two levels. For the current task, it runs a step it calls Propose-Probe-Compose: it proposes edits, probes them by running the same task with each edit, then composes a refined harness from how the runs differ. It never sees the correct answer, only how the runs behaved. Across tasks, it keeps the harnesses it adopted and the lessons that evidence supports, to guide the next task. This is a research release, not an app. It supports three benchmarks, JobBench (professional work), LAB (legal work) and WorkBuddy-Bench (office, web and code tasks), and two executors, the coding agents that carry out the task: OpenCode, the default, and Codex.
+
+**When should you use Harness2?**
+Reach for it when you study how to improve an agent without retraining its model, or want to reproduce the paper's results on JobBench, LAB or WorkBuddy-Bench. It suits someone comfortable in the terminal on Linux. It is not a way to speed up your own everyday assistant. The README warns that executors have unrestricted network access and Codex runs with its sandbox, the safety fence around it, switched off, and that public benchmark answers may be found online, so an agent with web access could look up the answers and inflate its score. Set network restrictions before you evaluate anything.
+
+**How do you install and use Harness2?**
+1. On Linux, download the project from its GitHub page (the green Code button) and unpack it. Open a terminal, the window where you type commands, and go to that folder (type cd, a space, the folder's name, and press Enter). Install uv first if you do not have it, following the guide at docs.astral.sh/uv. Then create a virtual environment, a private Python 3.12 workspace that keeps this project's packages apart from the rest of your computer, and switch it on, with `uv venv --python 3.12 .venv` followed by `source .venv/bin/activate`.
+2. Paste the command below and press Enter. It installs Harness2 from that folder. The word render in square brackets inside the command adds the extras it needs to draw its reports.
+3. Run the local demo with `harness2-demo --output runs/demo --k 2`. It tries both ways of repeating the refine step, several edits side by side (parallel) and one edit after another (sequential), with scripted editors standing in for the AI model and real Python runs, and needs no model account, so nothing is billed. Look in runs/demo for the results. Only move on to a benchmark after reading the README's Install and Run a benchmark sections, and start with one task, because model-backed runs incur API costs.
+
+**Curator's note:** Run the free local demo first, then one benchmark task, because real runs bill your model account. Set network restrictions before you evaluate, since the executors can reach the open web.
+
+---
+
 ## Categories
 
 - **Design**: Impeccable, Figma MCP, Apple Design, Skill UI, Higgsfield CLI, Taste Skill, 21st MCP, Web Design Guidelines, Image to Code, Awesome DESIGN.md, Screenshot to Code, Remotion Skills, HyperFrames, OpenMontage, Voicebox, Hairline, Awesome Opus 5.5 Videos, Adobe Creative Suite Alternatives / ArtCraft, dream-loop
-- **Workflow**: Superpowers, Spec-Kit, Ralph Loop, Notchi, Claude Code Setup, Task Observer, Autoresearch, Agent Skills, Claude Plugin Directory, Knowledge Work Plugins
+- **Workflow**: Superpowers, Spec-Kit, Ralph Loop, Notchi, Claude Code Setup, Task Observer, Autoresearch, Agent Skills, Claude Plugin Directory, Knowledge Work Plugins, Harness2
 - **Connections**: Chrome DevTools MCP, Context7, Agent-Reach, Watch, Playwright CLI, Supabase Plugin, Telegram, Discord, Linear, Notion Plugin for Claude Code, ScrapeGraphAI, Google Maps Scraper Kit, DaVinci Resolve MCP Bridge, CLI-Anything, ARTEMIS
 - **Coding**: Repomix, Codex for Claude Code, OmniRoute, Headroom, Strix, SkillSpector, Security Audit Skill, Reverse Engineer Anything
 - **Knowledge**: LLM Wiki, Obsidian Skills, Claude Mem, OKF Graph Wiki

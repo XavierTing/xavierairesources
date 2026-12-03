@@ -66,6 +66,7 @@ Curated by Xavier Ting, Vice President at OCBC, Singapore. Nobody paid to be on 
 - [Adobe Creative Suite Alternatives / ArtCraft](https://xaviertingai.com/tools/adobe-creative-suite-alternatives-artcraft.html): Gives you free, open-source stand-ins for Adobe's creative apps
 - [ARTEMIS](https://xaviertingai.com/tools/artemis.html): Lets your AI assistant use a real Android phone the way you would
 - [dream-loop](https://xaviertingai.com/tools/dream-loop.html): Has your coding agent build to match a picture of the finished result
+- [Harness2](https://xaviertingai.com/tools/harness2.html): Refines the setup around an AI agent one task at a time, without retraining the model
 
 ## Course
 
