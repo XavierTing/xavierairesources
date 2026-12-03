@@ -1525,8 +1525,34 @@ const TOOLS = [
     status: "Reviewed · Not tested",
     note: "The idea worth borrowing is the target picture: an agent that can see what good looks like and measure the gap does better than one told to make it look nice. Set a time limit, or the loop will spend as much of your plan as it can."
   },
+  {
+    num: "61",
+    added: "2026-12-03",
+    updated: "2026-12-03",
+    name: "Harness2",
+    category: "Workflow",
+    maker: "Google Research",
+    makerType: "org",
+    tagline: "Refines the setup around an AI agent one task at a time, without retraining the model",
+    blurb: "You give it a task, and it edits the system around the AI model, eight parts in all, among them the prompt, memory, skills and tool guidance. It tries each edit on that same task, compares the runs, and keeps the mix that worked, while the model itself stays untouched. The authors report gains of up to 11.5 points of score on WorkBuddy-Bench, one of three benchmarks (standard test sets) it ships with, and a local demo runs with no model account.",
+    repo: "https://github.com/google-research/harness2",
+    repoLabel: "GITHUB REPO",
+    needs: "Linux, Python 3.12, and uv, a free helper that installs Python packages. The local demo needs nothing else and no model account. The model-backed benchmark runs also need Node.js 20 or newer, the Google Cloud CLI, a Google Cloud project with Vertex AI (Google's hosted AI service) named in the project's .env settings file, and the extra software for each benchmark: Pandoc and Poppler, two document converters, for LAB, and Docker, which runs programs in sealed boxes, for WorkBuddy-Bench",
+    cost: "Free and open source under the Apache 2.0 licence. The local demo costs nothing. Runs on the real benchmarks call AI models and incur API costs, charges for each request, so start with a small task selection. The README says this is not an officially supported Google product.",
+    why: "An AI agent is a model plus the system around it: the prompt, the tools, the memory and the rest. That system is called the harness, and it is usually tuned once by hand and then reused, even when a new task is quite different. Harness2 (written Harness² by its authors) treats the harness as something to refine while the agent works, with the model's weights, its learned settings, left fixed. It exposes eight editable parts: system prompt, guardrails, memory, tool guidance, subagents, skills, scripts and plugins. It works at two levels. For the current task, it runs a step it calls Propose-Probe-Compose: it proposes edits, probes them by running the same task with each edit, then composes a refined harness from how the runs differ. It never sees the correct answer, only how the runs behaved. Across tasks, it keeps the harnesses it adopted and the lessons that evidence supports, to guide the next task. This is a research release, not an app. It supports three benchmarks, JobBench (professional work), LAB (legal work) and WorkBuddy-Bench (office, web and code tasks), and two executors, the coding agents that carry out the task: OpenCode, the default, and Codex.",
+    when: "Reach for it when you study how to improve an agent without retraining its model, or want to reproduce the paper's results on JobBench, LAB or WorkBuddy-Bench. It suits someone comfortable in the terminal on Linux. It is not a way to speed up your own everyday assistant. The README warns that executors have unrestricted network access and Codex runs with its sandbox, the safety fence around it, switched off, and that public benchmark answers may be found online, so an agent with web access could look up the answers and inflate its score. Set network restrictions before you evaluate anything.",
+    how: [
+      "On Linux, download the project from its GitHub page (the green Code button) and unpack it. Open a terminal, the window where you type commands, and go to that folder (type cd, a space, the folder's name, and press Enter). Install uv first if you do not have it, following the guide at docs.astral.sh/uv. Then create a virtual environment, a private Python 3.12 workspace that keeps this project's packages apart from the rest of your computer, and switch it on, with `uv venv --python 3.12 .venv` followed by `source .venv/bin/activate`.",
+      "Paste the command below and press Enter. It installs Harness2 from that folder. The word render in square brackets inside the command adds the extras it needs to draw its reports.",
+      "Run the local demo with `harness2-demo --output runs/demo --k 2`. It tries both ways of repeating the refine step, several edits side by side (parallel) and one edit after another (sequential), with scripted editors standing in for the AI model and real Python runs, and needs no model account, so nothing is billed. Look in runs/demo for the results. Only move on to a benchmark after reading the README's Install and Run a benchmark sections, and start with one task, because model-backed runs incur API costs."
+    ],
+    command: "uv pip install -e '.[render]'",
+    commandTarget: "terminal",
+    status: "Reviewed · Not tested",
+    note: "Run the free local demo first, then one benchmark task, because real runs bill your model account. Set network restrictions before you evaluate, since the executors can reach the open web."
+  },
 ];
 
 /* Bump this when you edit the log — it feeds the colophon status line.
    og-image.png carries no tool count, so adding an entry does not stale it. */
-const LOG_UPDATED = "17.11.2026";
+const LOG_UPDATED = "03.12.2026";
