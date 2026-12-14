@@ -1551,8 +1551,162 @@ const TOOLS = [
     status: "Reviewed · Not tested",
     note: "Run the free local demo first, then one benchmark task, because real runs bill your model account. Set network restrictions before you evaluate, since the executors can reach the open web."
   },
+  {
+    num: "62",
+    added: "2026-12-14",
+    updated: "2026-12-14",
+    name: "mesh3d",
+    category: "Inspiration",
+    maker: "Andy Broncek and Majo Puterka",
+    makerType: "person",
+    tagline: "Shows you websites built around live 3D graphics, gathered in one gallery",
+    blurb: "A hand-picked gallery of websites that draw interactive 3D scenes in the browser with Three.js, a free toolkit for 3D on web pages. You can sort by latest or featured and switch between finished websites and smaller experiments. A weekly email sends six picks.",
+    repo: "https://mesh3d.gallery",
+    repoLabel: "VISIT SITE",
+    needs: "A web browser. No account is needed to browse. To build from what you find, an AI assistant that can read images, such as ChatGPT or Claude (their free versions accept screenshots, within usage limits), or a coding assistant that edits your website's files, such as Claude Code",
+    cost: "Free to browse and free to submit a site. A Pro plan is marked as coming soon, with no price yet, as of December 2026.",
+    why: "3D on a website is hard to describe in words, so asking an AI for something like a product that floats and turns as you scroll tends to get you a spinning cube. mesh3d collects real sites where 3D is the centre of the page, such as product launches, portfolios and studio sites, all running live in the browser with Three.js, a free toolkit for drawing 3D in web pages. Unlike Awwwards, which judges every kind of website, it shows only sites built around 3D. Seeing a few side by side shows you what is possible and gives you the words and examples to ask for. A Makers page lists the studios behind the work, which is a quick way to find more from a team whose style you like. It is a gallery to look at, not a library of parts: nothing can be downloaded, and every site shown belongs to the people who made it.",
+    when: "Reach for it when you are planning a page with 3D, such as a product that turns as the visitor scrolls, and want to see what good looks like first. Many of these sites are heavy, so open them on a recent computer and expect some to run slowly on a phone. A chatbot is enough to plan it from screenshots, but building it usually takes a coding assistant that edits your site's files, and several rounds of changes, because 3D is among the harder things to get right.",
+    how: [
+      "Open mesh3d.gallery and browse, or sort by latest to see the newest additions. Switch to Experiments for smaller demos built around one idea, which are easier to aim for on a first try.",
+      "Open the sites that catch your eye and write down what you like in plain words: how the camera moves, what happens when you scroll, how the text sits over the 3D. Take a screenshot of the moment you mean.",
+      "Give your AI assistant the screenshot and your notes, and ask for something in that spirit with your own content, for example a product that turns as the visitor scrolls. Using a screenshot privately as a reference is ordinary practice; publishing a site's 3D models, images or text as your own is not, because they belong to its makers."
+    ],
+    command: null,
+    commandTarget: null,
+    status: "Reviewed · Not tested",
+    note: "A quick way to set your ambition before you ask an AI for 3D. Pick an experiment rather than a full site for your first attempt."
+  },
+  {
+    num: "63",
+    added: "2026-12-14",
+    updated: "2026-12-14",
+    name: "recent.design",
+    category: "Inspiration",
+    tagline: "Gives you a daily feed of new design work, credited to its designers",
+    blurb: "A feed of recent design work gathered from posts on X (the social network formerly called Twitter), sorted into websites, app screenshots, app icons, launch videos and link preview images, each credited to its designer. It also lists skills, saved instructions that teach a coding assistant design habits, with links to each one.",
+    repo: "https://recent.design",
+    repoLabel: "VISIT SITE",
+    needs: "A web browser. No account is needed to browse. To build from what you find, an AI assistant that can read images, such as ChatGPT or Claude (their free versions accept screenshots, within usage limits)",
+    cost: "Free to browse, with no prices or sign-up shown as of December 2026. Some tiles in the feed are paid sponsor placements.",
+    why: "Good design ideas turn up scattered across social media, and following enough designers to see them takes time. recent.design gathers that work into one feed you can filter by kind, such as web interfaces, branding, motion or posters, and every item names its designer, so you can follow the people whose work you like. It covers small pieces too, such as the preview image that appears when someone shares a link to your site, which are easy to forget when you build with AI. It is about what is new: for many versions of one part of a screen, Collect UI is the better place. A separate Skills page lists skills, saved sets of instructions that teach a coding assistant (an AI that edits the files on your computer, such as Claude Code) better design habits, sorted by job and linked to where each one lives on GitHub, the site where code projects are shared. The feed shows other people's work to learn from, not files to reuse, and some tiles are sponsored.",
+    when: "Reach for it for a few minutes before you start a page or a launch, when you want current examples rather than the same famous sites, or when you need ideas for a small piece such as an app icon or a link preview image. Use the Skills page if you already work with a coding assistant such as Claude Code and want it to design with more care.",
+    how: [
+      "Open recent.design and pick a kind at the top, such as Websites or App Icons, then narrow it with a filter such as Web Interface or Branding.",
+      "Save two or three pieces you like as screenshots and write one line on what each does well, such as a bold headline or a quiet colour palette. Click a designer's name to see more of their work.",
+      "Give the screenshots and your notes to your AI assistant as a reference for your own page, and ask it to borrow the idea rather than copy the design. If you use a coding assistant such as Claude Code, browse the Skills page and read a skill's GitHub page first: it shows the one command that installs it and what the skill will tell your assistant to do."
+    ],
+    command: null,
+    commandTarget: null,
+    status: "Reviewed · Not tested",
+    note: "Good for keeping your eye current. Skip the sponsored tiles, and treat the skills as a list to check rather than a recommendation."
+  },
+  {
+    num: "64",
+    added: "2026-12-14",
+    updated: "2026-12-14",
+    name: "Mobbin",
+    category: "Inspiration",
+    maker: "Mobbin",
+    makerType: "org",
+    tagline: "Lets you search real screens from shipped apps to see how others solved the same problem",
+    blurb: "A library of more than 600,000 screenshots from real mobile apps, web apps and websites, searchable by the words on screen and by interface pattern, a common kind of screen such as a sign-up form. It also records flows, the run of screens for one task such as signing up. Most of it needs a paid plan.",
+    repo: "https://mobbin.com",
+    repoLabel: "VISIT SITE",
+    needs: "A web browser and a free account to look. Search, flows and copying screens into a design app such as Figma need the Pro plan. To build from what you find, an AI assistant that can read images, such as ChatGPT or Claude (their free versions accept screenshots, within usage limits). To let an assistant search Mobbin for you, Pro and an assistant that accepts MCP connections, such as Claude, ChatGPT or Cursor, a code editor with AI built in",
+    cost: "A free plan shows a limited set of apps and up to three collections, with no search or flows. Pro costs US$120 a year or US$45 every three months, and Team costs US$192 a year per person. There is no monthly plan. Prices exclude tax, as of December 2026.",
+    why: "When you design a sign-up page or a settings screen, the useful question is how the apps people already use handle it. Mobbin answers that with screenshots of real, shipped products rather than designers' mock-ups, and adds new ones every week. You can search for a pattern, such as a paywall (the screen that asks you to pay) or an empty state (what an app shows before there is anything in it), or for words that appear on screen, and see dozens of answers side by side. Flows show every screen in order for one task, such as checking out, so you see the steps between screens as well as the screens. On Pro it also offers MCP, a standard plug that lets an AI assistant use another service, so your assistant can search Mobbin itself while it designs. The screens are other companies' products: study them, then build your own version. Most of the value, including search and flows, sits behind the paid plan.",
+    when: "Reach for it when you are designing a common screen, such as onboarding, checkout or settings, and want to see how established apps do it before your AI builds one. It pays off most if you design apps often. For an occasional look, browse what the free plan shows first and decide from that whether Pro is worth it.",
+    how: [
+      "Open mobbin.com and make a free account. Browse the apps the free plan shows to get a feel for the library before you pay for anything.",
+      "If you pay for Pro, search for the screen you are building, such as onboarding, or open a flow to see every step in order, and save the ones you like to a collection. On the free plan, browse the apps it shows and take screenshots of the screens closest to yours.",
+      "Give your AI assistant two or three screenshots and ask it to build your version of that screen with your own content and colours. On Pro you can also connect your assistant to Mobbin (mobbin.com/mcp explains how for each assistant) and ask it to search Mobbin itself, for example: find three checkout flows from shopping apps and summarise how they handle the address step."
+    ],
+    command: null,
+    commandTarget: null,
+    status: "Reviewed · Not tested",
+    note: "The most direct way to see how real apps handle a screen, priced for people who design apps often. See what the free plan shows before you pay."
+  },
+  {
+    num: "65",
+    added: "2026-12-14",
+    updated: "2026-12-14",
+    name: "ThreeUI",
+    category: "Inspiration",
+    maker: "Meng To",
+    makerType: "person",
+    tagline: "Gives you ready-made 3D pieces for web pages, with a free set you may reuse",
+    blurb: "A catalogue of 3D parts for web pages built with Three.js, a free toolkit for 3D in the browser: moving backgrounds, hero sections (the large area at the top of a page) and full page templates. The free Community set of about fifty parts is open source, and the Pro parts cost extra.",
+    repo: "https://threeui.com",
+    repoLabel: "VISIT SITE",
+    needs: "A web browser to browse. To use the parts: a website project, meaning your site's files in a folder on your computer. Node.js, free from nodejs.org, which runs small tools on your computer and supplies npm, the command that installs a package (a bundle of ready-made code). A coding assistant that edits those files, such as Claude Code or Cursor, if you are not writing the code yourself",
+    cost: "The Community set is free and open source under the MIT licence, which allows use in your own and commercial work. Pro adds more parts, with their source code and the right to use those Pro parts commercially, for $199 a year or $299 once for lifetime access, as of December 2026 (the site shows the $ sign without naming a currency). The install command gets the free set only. The MCP connection for AI assistants needs Pro.",
+    why: "Galleries show you 3D websites you cannot use. ThreeUI gives you parts you can, and it is the only site under this tab whose code you may reuse. Each one is working code built on Three.js, a free toolkit for drawing 3D in web pages: a background that moves, a glowing shape behind a headline, a hero section (the large area at the top of a page), or a whole page template. Many rely on shaders, small programs that colour every dot on the screen and create the ripples and glows. The Community set of about fifty parts is free under the MIT licence, which means you may reuse the code, including in paid work, as long as the short licence text that comes with the code stays with it. Pro adds more parts and an MCP connection, a standard plug that lets an AI assistant browse every template and source file for you. The site was slow to load when checked, and Pro parts cannot be reused without paying.",
+    when: "Reach for it when you want a 3D effect on a real page soon, such as a moving background behind a headline, and would rather adapt working code than have an AI write 3D from nothing. You need a website project that you or your coding assistant can edit. Check it on a phone before you keep it, because 3D effects can drain the battery and slow older devices.",
+    how: [
+      "Open threeui.com and browse the components and templates. Note which ones are Community, the free set, and which are marked Pro.",
+      "Install Node.js from nodejs.org if you do not have it. Open the Terminal app, the window where you type commands (on Windows, PowerShell), go to your website project's folder (type cd, a space, drag the folder onto the window, and press Enter), then paste the command below. This installs the free Community set only. If you use a coding assistant, you can ask it to run the command for you.",
+      "Ask your coding assistant to put one part on your page, for example: add a ThreeUI background behind the main headline and use my brand colours. Then open the page in your browser, drag the window as narrow as a phone screen, and keep the effect only if it still moves smoothly."
+    ],
+    command: "npm install @designcodeio/threeui",
+    commandTarget: "terminal",
+    status: "Reviewed · Not tested",
+    note: "The only one of these design sites whose code you may actually reuse, and only its free set. Start with one background, not a whole page."
+  },
+  {
+    num: "66",
+    added: "2026-12-14",
+    updated: "2026-12-14",
+    name: "Collect UI",
+    category: "Inspiration",
+    maker: "Panda Network",
+    makerType: "org",
+    tagline: "Shows you a gallery of interface designs to browse by category",
+    blurb: "A gallery of interface designs, meaning the screens and parts of screens people tap and click, that you can browse by category, by designer or by what is trending. It started in 2016 with designs posted on Dribbble, and sponsor links fill its sidebar.",
+    repo: "https://collectui.com",
+    repoLabel: "VISIT SITE",
+    needs: "A web browser. No account is needed to browse. To build from what you find, an AI assistant that can read images, such as ChatGPT or Claude (their free versions accept screenshots, within usage limits)",
+    cost: "Free to browse, with no prices or sign-up shown as of December 2026. Sponsors pay for it, and their banners and links sit beside the designs.",
+    why: "Sometimes you need ideas for one piece of a screen, such as a sign-up form, a pricing table or a settings page, rather than for a whole website. Collect UI is a long-running gallery of interface designs, the screens and parts of screens people tap and click, which you can browse by category to see many versions of the same piece. Where recent.design shows what is new, Collect UI is sorted by the part of the screen. It started in 2016 as a collection of designs posted on Dribbble, a site where designers share their work. Many are concept shots made to show off a designer's skill, so they look polished but were not all built or tested with real people. For how shipped apps handle a screen, Mobbin is the better source. It is run by Panda Network, a group of design websites, and paid for by sponsors whose links fill the sidebar. The designs belong to the designers who posted them.",
+    when: "Reach for it when you are designing one part of a screen and want a wide spread of ideas quickly, such as twenty versions of a login form. Treat what you see as ideas to adapt, and check anything you borrow against how real apps behave before you build it.",
+    how: [
+      "Open collectui.com, choose Categories, and pick the part of a screen you are working on. Skip past the sponsor banners, which are adverts, not designs.",
+      "Pick two or three designs that suit your page and take screenshots. Click a designer's name to see more of their work.",
+      "Give your AI assistant the screenshots and ask it to design your version of that part with your own text and colours. Check it still works the way people expect, for example that a login form has a visible way to reset a forgotten password."
+    ],
+    command: null,
+    commandTarget: null,
+    status: "Reviewed · Not tested",
+    note: "Fast for a spread of ideas on one piece of a screen. A polished concept shot is not proof that a design works, so check it against Mobbin or real apps."
+  },
+  {
+    num: "67",
+    added: "2026-12-14",
+    updated: "2026-12-14",
+    name: "Awwwards",
+    category: "Inspiration",
+    maker: "Awwwards",
+    makerType: "org",
+    tagline: "Shows you new websites scored by a jury of designers, with one picked each day",
+    blurb: "An awards site where a jury of at least 18 designers and developers scores new websites, and one is named Site of the Day each day. Its gallery filters by category, colour, font and technology, including Three.js, a toolkit for 3D on web pages.",
+    repo: "https://www.awwwards.com",
+    repoLabel: "VISIT SITE",
+    needs: "A web browser. No account is needed to browse. To build from what you find, an AI assistant that can read images, such as ChatGPT or Claude (their free versions accept screenshots, within usage limits)",
+    cost: "Free to browse with no account. Submitting your own site for judging costs $65 per site (the site shows the $ sign without naming a currency), and paid Pro plans, courses and other extras are offered throughout the site, as of December 2026.",
+    why: "When you want to know which new websites designers rate highest, a list chosen by many judges beats your own scrolling. Awwwards scores each submitted site on design (40 percent of the score), usability (30), creativity (20) and content (10). At least 18 jurors score each site, and the three scores furthest from the average are dropped, so one judge cannot swing the result. Sites scoring 6.5 out of 10 or more get an Honorable Mention, and each day's best goes on to compete for site of the month and of the year. The gallery's filters let you look up, for example, sites in a certain colour or built with Three.js, a toolkit for 3D on web pages. Keep two things in mind: makers pay to enter, so it shows the sites whose makers chose to submit, not the whole web, and winners are often ambitious studio work that is harder to build than it looks. For sites built around 3D only, mesh3d is narrower.",
+    when: "Reach for it when you want a high bar to aim at, or when you are after a particular feel, such as a dark portfolio or a playful product page, and want winners to compare. Look at sites on a phone as well as a computer, because some award winners are slow or hard to use on a small screen.",
+    how: [
+      "Open awwwards.com and look at today's Site of the Day, or open Websites and filter by category, colour or technology to match what you are building.",
+      "Click into a site to see its scores, then visit it. Write down in plain words what makes it work, such as the size of the type, what happens as you scroll, or the photography, and take screenshots of those moments.",
+      "Give your notes and screenshots to your AI assistant and ask for one idea from them on your own page, such as the oversized headline, rather than the whole site. Using screenshots privately as a reference is ordinary practice, but the sites belong to their makers, so borrow ideas, not their text, images or code."
+    ],
+    command: null,
+    commandTarget: null,
+    status: "Reviewed · Not tested",
+    note: "A high bar to aim at. Take one idea from a winner at a time: asking an AI to rebuild a whole award site rarely ends well."
+  }
 ];
 
 /* Bump this when you edit the log — it feeds the colophon status line.
    og-image.png carries no tool count, so adding an entry does not stale it. */
-const LOG_UPDATED = "03.12.2026";
+const LOG_UPDATED = "14.12.2026";

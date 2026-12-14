@@ -167,7 +167,10 @@ const APP_CATEGORY = {
   Knowledge: "ReferenceApplication",
   Writing: "UtilitiesApplication",
   Website: "ReferenceApplication",
+  Inspiration: "DesignApplication",
 };
+
+const BROWSER_CATEGORIES = new Set(["Website", "Inspiration"]);
 
 function toolNode(t) {
   const owner = t.maker || repoOwner(t.repo);
@@ -178,9 +181,9 @@ function toolNode(t) {
     ? t.makerType === "person"
     : !t.maker && !!repoOwner(t.repo);
   return {
-    /* a Website entry is used in a browser, not installed, and WebApplication
-       is the schema.org type for exactly that */
-    "@type": t.category === "Website" ? "WebApplication" : "SoftwareApplication",
+    /* Website and Inspiration entries are used in a browser, not installed,
+       and WebApplication is the schema.org type for exactly that */
+    "@type": BROWSER_CATEGORIES.has(t.category) ? "WebApplication" : "SoftwareApplication",
     "@id": `${toolUrl(t)}#tool`,
     name: t.name,
     description: t.blurb || t.tagline,

@@ -67,6 +67,12 @@ Curated by Xavier Ting, Vice President at OCBC, Singapore. Nobody paid to be on 
 - [ARTEMIS](https://xaviertingai.com/tools/artemis.html): Lets your AI assistant use a real Android phone the way you would
 - [dream-loop](https://xaviertingai.com/tools/dream-loop.html): Has your coding agent build to match a picture of the finished result
 - [Harness2](https://xaviertingai.com/tools/harness2.html): Refines the setup around an AI agent one task at a time, without retraining the model
+- [mesh3d](https://xaviertingai.com/tools/mesh3d.html): Shows you websites built around live 3D graphics, gathered in one gallery
+- [recent.design](https://xaviertingai.com/tools/recent-design.html): Gives you a daily feed of new design work, credited to its designers
+- [Mobbin](https://xaviertingai.com/tools/mobbin.html): Lets you search real screens from shipped apps to see how others solved the same problem
+- [ThreeUI](https://xaviertingai.com/tools/threeui.html): Gives you ready-made 3D pieces for web pages, with a free set you may reuse
+- [Collect UI](https://xaviertingai.com/tools/collect-ui.html): Shows you a gallery of interface designs to browse by category
+- [Awwwards](https://xaviertingai.com/tools/awwwards.html): Shows you new websites scored by a jury of designers, with one picked each day
 
 ## Course
 
